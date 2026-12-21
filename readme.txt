@@ -3,7 +3,7 @@ Contributors: Colorlib
 Requires at least: 6.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Version: 1.1.1
+Version: 1.1.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.en.html
 Tags: blog, portfolio, photography, two-columns, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, full-width-template, block-patterns, block-styles, wide-blocks, sticky-post, theme-options, threaded-comments, translation-ready
@@ -93,6 +93,10 @@ The WordPress logo belongs to Automattic.
 Any other image included & distributed with the theme has been licensed under the GPL and is the creative work of Colorlib.com.
 
 == Changelog ==
+
+= 1.1.2 =
+* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+
 =1.1.1=
 - Fixed the Customizer crashing with a critical error while Bonkers Addons is active
 - Removed Bonkers Addons' duplicate Front Page Sections panel and its unauthenticated section-order request
