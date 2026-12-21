@@ -1,0 +1,1489 @@
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bonkers 1.1.1\n"
+"Report-Msgid-Bugs-To: https://colorlibsupport.com/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-16T13:52:37+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: bonkers\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/blocks.php:26
+msgid "Bonkers"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/bonkers/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Bonkers is a free portfolio and blog theme for showing work rather than describing it: a full-width project grid, a filterable portfolio, and post layouts built for long reading. It needs no page builder and no companion plugin to configure, and supports the block editor through theme.json, block patterns and block styles."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com"
+msgstr ""
+
+#: 404.php:17
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#: 404.php:39
+msgid "Most Used Categories"
+msgstr ""
+
+#. translators: %1$s: smiley
+#: 404.php:60
+#, php-format
+msgid "Try looking in the monthly archives. %1$s"
+msgstr ""
+
+#. translators: %s: post title
+#: comments.php:31
+#, php-format
+msgctxt "comments title"
+msgid "One Reply to &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:35
+#, php-format
+msgctxt "comments title"
+msgid "%1$s Reply to &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s Replies to &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:51
+#: comments.php:74
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:54
+#: comments.php:77
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php:55
+#: comments.php:78
+msgid "Newer Comments"
+msgstr ""
+
+#: comments.php:90
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:103
+msgid "Comment"
+msgstr ""
+
+#: comments.php:110
+#: inc/widgets/class-bonkers-team-member.php:222
+#: inc/widgets/class-bonkers-testimonial.php:64
+msgid "Name"
+msgstr ""
+
+#: comments.php:111
+#: inc/widgets/class-bonkers-contact-info.php:143
+#: template-parts/section-contact.php:82
+msgid "Email"
+msgstr ""
+
+#: comments.php:112
+#: inc/widgets/class-bonkers-contact-info.php:155
+msgid "Website"
+msgstr ""
+
+#: footer.php:122
+msgid "&copy; Copyright"
+msgstr ""
+
+#: footer.php:124
+msgid "Theme : Bonkers"
+msgstr ""
+
+#: functions.php:96
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:97
+msgid "Social Menu"
+msgstr ""
+
+#: functions.php:98
+msgid "Footer Menu"
+msgstr ""
+
+#: header.php:60
+msgid "Main Menu"
+msgstr ""
+
+#. translators: %s: the PHP version this site is running.
+#: inc/back-compat.php:38
+#: inc/back-compat.php:52
+#: inc/back-compat.php:69
+#, php-format
+msgid "Bonkers requires at least PHP version 7.4. You are running version %s. Please upgrade and try again."
+msgstr ""
+
+#: inc/blocks.php:27
+msgid "Sections built from core blocks, styled to match the theme."
+msgstr ""
+
+#: inc/blocks.php:54
+msgid "Fill on hover"
+msgstr ""
+
+#: inc/blocks.php:59
+msgid "Soft corners"
+msgstr ""
+
+#: inc/blocks.php:64
+msgid "Framed"
+msgstr ""
+
+#: inc/blocks.php:69
+msgid "Tile"
+msgstr ""
+
+#: inc/blocks.php:74
+msgid "Card"
+msgstr ""
+
+#: inc/blocks.php:79
+msgid "Cards"
+msgstr ""
+
+#: inc/blocks.php:84
+msgid "Centered"
+msgstr ""
+
+#: inc/blocks.php:89
+msgid "Short rule"
+msgstr ""
+
+#: inc/blocks.php:94
+msgid "Checklist"
+msgstr ""
+
+#: inc/class-bonkers-helper.php:83
+msgid "Install : "
+msgstr ""
+
+#: inc/class-bonkers-helper.php:85
+msgid "Activate : "
+msgstr ""
+
+#: inc/class-bonkers-helper.php:87
+msgid "Update : "
+msgstr ""
+
+#: inc/customizer-controls/class-bonkers-customize-controls.php:75
+msgid "PT Sans (bundled)"
+msgstr ""
+
+#: inc/customizer-controls/class-bonkers-customize-controls.php:76
+msgid "System UI"
+msgstr ""
+
+#: inc/customizer-controls/class-bonkers-customize-controls.php:77
+msgid "System serif"
+msgstr ""
+
+#: inc/customizer-controls/class-bonkers-customize-controls.php:78
+msgid "System monospace"
+msgstr ""
+
+#: inc/customizer-controls/class-bonkers-customize-controls.php:123
+msgid "Font"
+msgstr ""
+
+#: inc/customizer-controls/class-bonkers-customize-controls.php:135
+msgid "Base size (px)"
+msgstr ""
+
+#. translators: %d: number of footer columns.
+#: inc/customizer-controls/class-bonkers-customize-controls.php:225
+#, php-format
+msgid "%d column"
+msgid_plural "%d columns"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/customizer-controls/class-bonkers-customize-section-actions.php:56
+msgid "Dismiss this action"
+msgstr ""
+
+#: inc/customizer-controls/class-bonkers-customize-section-actions.php:73
+msgid "Nothing left to set up. Have a look around."
+msgstr ""
+
+#: inc/customizer-front-page.php:80
+msgid "Welcome"
+msgstr ""
+
+#: inc/customizer-front-page.php:82
+#: inc/customizer-front-page.php:93
+#: inc/customizer-front-page.php:99
+#: inc/customizer-front-page.php:110
+#: inc/customizer-front-page.php:123
+#: inc/customizer-front-page.php:130
+#: inc/customizer-front-page.php:140
+#: inc/customizer-front-page.php:151
+#: inc/customizer-front-page.php:157
+#: inc/customizer-front-page.php:164
+#: inc/customizer-front-page.php:171
+#: inc/customizer-front-page.php:183
+#: inc/customizer-front-page.php:190
+msgid "Show this section"
+msgstr ""
+
+#: inc/customizer-front-page.php:83
+msgid "Headline"
+msgstr ""
+
+#: inc/customizer-front-page.php:83
+#: template-parts/section-welcome.php:22
+msgid "Every Great Company<br> Starts With An Idea"
+msgstr ""
+
+#: inc/customizer-front-page.php:84
+#: inc/customizer-front-page.php:132
+msgid "Background image"
+msgstr ""
+
+#: inc/customizer-front-page.php:85
+#: inc/customizer-front-page.php:115
+#: inc/customizer-front-page.php:133
+#: inc/customizer-front-page.php:175
+msgid "Button text"
+msgstr ""
+
+#: inc/customizer-front-page.php:85
+#: template-parts/section-welcome.php:10
+msgid "View More"
+msgstr ""
+
+#: inc/customizer-front-page.php:86
+#: inc/customizer-front-page.php:116
+#: inc/customizer-front-page.php:134
+msgid "Button link"
+msgstr ""
+
+#: inc/customizer-front-page.php:90
+msgid "Services"
+msgstr ""
+
+#: inc/customizer-front-page.php:91
+msgid "The cards come from the Services widget area."
+msgstr ""
+
+#: inc/customizer-front-page.php:97
+msgid "Work"
+msgstr ""
+
+#: inc/customizer-front-page.php:100
+#: inc/customizer-front-page.php:111
+#: inc/customizer-front-page.php:131
+#: inc/customizer-front-page.php:141
+#: inc/customizer-front-page.php:158
+#: inc/customizer-front-page.php:165
+#: inc/customizer-front-page.php:172
+#: inc/customizer-front-page.php:184
+#: inc/customizer-front-page.php:191
+msgid "Heading"
+msgstr ""
+
+#: inc/customizer-front-page.php:100
+#: template-parts/section-work.php:25
+msgid "Selected work"
+msgstr ""
+
+#: inc/customizer-front-page.php:101
+#: inc/customizer-front-page.php:192
+msgid "Intro"
+msgstr ""
+
+#: inc/customizer-front-page.php:102
+msgid "Columns"
+msgstr ""
+
+#: inc/customizer-front-page.php:103
+msgid "Link text"
+msgstr ""
+
+#: inc/customizer-front-page.php:103
+#: template-parts/section-work.php:27
+msgid "See everything"
+msgstr ""
+
+#: inc/customizer-front-page.php:104
+msgid "Link URL"
+msgstr ""
+
+#: inc/customizer-front-page.php:108
+msgid "Image and text"
+msgstr ""
+
+#: inc/customizer-front-page.php:111
+#: template-parts/section-image.php:18
+msgid "Start Growing your Business"
+msgstr ""
+
+#: inc/customizer-front-page.php:112
+#: inc/customizer-front-page.php:173
+#: inc/widgets/class-bonkers-phone-feature.php:184
+#: inc/widgets/class-bonkers-service.php:196
+msgid "Text"
+msgstr ""
+
+#: inc/customizer-front-page.php:113
+#: inc/widgets/class-bonkers-client-logo.php:107
+#: inc/widgets/class-bonkers-phone-feature.php:141
+#: inc/widgets/class-bonkers-service.php:153
+#: inc/widgets/class-bonkers-team-member.php:198
+msgid "Image"
+msgstr ""
+
+#: inc/customizer-front-page.php:114
+msgid "Image side"
+msgstr ""
+
+#: inc/customizer-front-page.php:115
+#: template-parts/section-image.php:19
+msgid "Learn More"
+msgstr ""
+
+#: inc/customizer-front-page.php:120
+#: inc/widgets/class-bonkers-contact-info.php:149
+#: template-parts/section-contact.php:92
+msgid "Phone"
+msgstr ""
+
+#: inc/customizer-front-page.php:121
+msgid "The features either side come from the Phone widget areas."
+msgstr ""
+
+#: inc/customizer-front-page.php:124
+msgid "Screen image"
+msgstr ""
+
+#: inc/customizer-front-page.php:128
+msgid "Call to action"
+msgstr ""
+
+#: inc/customizer-front-page.php:133
+#: template-parts/section-cta.php:8
+msgid "Sign Up"
+msgstr ""
+
+#: inc/customizer-front-page.php:138
+#: inc/extras.php:586
+msgid "Video"
+msgstr ""
+
+#: inc/customizer-front-page.php:141
+#: template-parts/section-video.php:20
+msgid "Your success is our most important priority"
+msgstr ""
+
+#: inc/customizer-front-page.php:142
+msgid "Text below the video"
+msgstr ""
+
+#: inc/customizer-front-page.php:143
+msgid "Video URL"
+msgstr ""
+
+#: inc/customizer-front-page.php:143
+msgid "YouTube, Vimeo, or a link to a video file."
+msgstr ""
+
+#: inc/customizer-front-page.php:144
+msgid "Poster image"
+msgstr ""
+
+#: inc/customizer-front-page.php:148
+msgid "Numbers"
+msgstr ""
+
+#: inc/customizer-front-page.php:149
+msgid "The figures come from the Numbers widget area."
+msgstr ""
+
+#: inc/customizer-front-page.php:155
+msgid "Team"
+msgstr ""
+
+#: inc/customizer-front-page.php:158
+#: template-parts/section-team.php:7
+msgid "The Team"
+msgstr ""
+
+#: inc/customizer-front-page.php:162
+msgid "Testimonials"
+msgstr ""
+
+#: inc/customizer-front-page.php:165
+#: template-parts/section-testimonials.php:18
+msgid "What clients say"
+msgstr ""
+
+#: inc/customizer-front-page.php:169
+#: inc/customizer-front-page.php:172
+#: inc/customizer-front-page.php:175
+#: template-parts/section-subscribe.php:29
+#: template-parts/section-subscribe.php:31
+msgid "Subscribe"
+msgstr ""
+
+#: inc/customizer-front-page.php:174
+msgid "Form action URL"
+msgstr ""
+
+#: inc/customizer-front-page.php:174
+msgid "Where the email address is sent, for example a Mailchimp form action."
+msgstr ""
+
+#: inc/customizer-front-page.php:176
+msgid "Field placeholder"
+msgstr ""
+
+#: inc/customizer-front-page.php:176
+#: template-parts/section-subscribe.php:32
+msgid "Enter your email..."
+msgstr ""
+
+#: inc/customizer-front-page.php:180
+msgid "Clients"
+msgstr ""
+
+#: inc/customizer-front-page.php:181
+msgid "The logos come from the Clients widget area."
+msgstr ""
+
+#: inc/customizer-front-page.php:184
+#: template-parts/section-clients.php:7
+msgid "The Clients"
+msgstr ""
+
+#: inc/customizer-front-page.php:188
+#: inc/customizer-front-page.php:191
+#: template-parts/section-contact.php:26
+msgid "Contact"
+msgstr ""
+
+#: inc/customizer-front-page.php:193
+#: inc/widgets/class-bonkers-contact-info.php:137
+#: template-parts/section-contact.php:102
+msgid "Address"
+msgstr ""
+
+#: inc/customizer-front-page.php:193
+msgid "Shown as text, and used for the map when a Maps API key is set."
+msgstr ""
+
+#: inc/customizer-front-page.php:194
+msgid "Email address"
+msgstr ""
+
+#: inc/customizer-front-page.php:195
+msgid "Telephone"
+msgstr ""
+
+#: inc/customizer-front-page.php:196
+msgid "Contact form"
+msgstr ""
+
+#: inc/customizer-front-page.php:197
+msgid "Google Maps API key"
+msgstr ""
+
+#: inc/customizer-front-page.php:197
+msgid "Optional. Without a key the address is shown as text and no map is loaded."
+msgstr ""
+
+#: inc/customizer-front-page.php:216
+msgid "&mdash; None &mdash;"
+msgstr ""
+
+#: inc/customizer-front-page.php:252
+msgid "Front Page Sections"
+msgstr ""
+
+#: inc/customizer-front-page.php:253
+msgid "The sections on the Front Page template, in the order they appear. Each section reads its content here and its items from the matching widget area."
+msgstr ""
+
+#: inc/customizer-front-page.php:364
+msgid "Image on the left"
+msgstr ""
+
+#: inc/customizer-front-page.php:365
+msgid "Image on the right"
+msgstr ""
+
+#: inc/customizer-front-page.php:373
+msgid "Two"
+msgstr ""
+
+#: inc/customizer-front-page.php:374
+msgid "Three"
+msgstr ""
+
+#: inc/customizer-front-page.php:375
+msgid "Four"
+msgstr ""
+
+#: inc/customizer.php:38
+msgid "Featured Color"
+msgstr ""
+
+#: inc/customizer.php:52
+msgid "Logo Color"
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "Headings Color"
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "Text Color"
+msgstr ""
+
+#: inc/customizer.php:94
+msgid "Link Color"
+msgstr ""
+
+#: inc/customizer.php:108
+msgid "Footer Background Color"
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "Header Background Color"
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "Typography"
+msgstr ""
+
+#: inc/customizer.php:139
+msgid "Body Text"
+msgstr ""
+
+#: inc/customizer.php:161
+msgid "Headings"
+msgstr ""
+
+#: inc/customizer.php:176
+msgid "Footer Settings"
+msgstr ""
+
+#: inc/customizer.php:187
+msgid "Show Footer Widgets ?"
+msgstr ""
+
+#: inc/customizer.php:220
+msgid "Footer Columns"
+msgstr ""
+
+#: inc/customizer.php:258
+msgid "Drag a section up or down to move it on the page."
+msgstr ""
+
+#: inc/extras.php:47
+msgid "Read more"
+msgstr ""
+
+#: inc/extras.php:121
+msgid "Previous Post"
+msgstr ""
+
+#: inc/extras.php:130
+msgid "Next Post"
+msgstr ""
+
+#: inc/extras.php:230
+msgid "Please define default parameters in the form of an array."
+msgstr ""
+
+#: inc/extras.php:235
+msgid "Please define an SVG icon filename."
+msgstr ""
+
+#: inc/extras.php:476
+msgid "Central Park, New York, NY, United States"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:64
+msgid "Set a static front page"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:65
+msgid "The Bonkers front page is a page template. Until Settings, Reading is set to show a static page, visitors land on the blog instead."
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:68
+msgid "Open Homepage Settings"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:72
+msgid "Apply the Front Page template"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:73
+msgid "Edit your front page and set its template to Front Page. That is what draws the welcome, services, team and contact sections."
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:76
+msgid "Edit the front page"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:80
+msgid "Fill the front page sections"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:81
+msgid "Services, phone features, numbers, team, testimonials and client logos are widgets. Drop a Bonkers widget into the matching Front Page area and the section appears; leave the area empty and it stays hidden."
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:84
+msgid "Open widgets"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:88
+msgid "Build the main menu"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:89
+msgid "Assign a menu to the Primary location so visitors can reach your work, your writing and your contact details."
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:92
+msgid "Open menus"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:96
+msgid "Add some work"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:97
+msgid "The Work section shows your six most recent posts with their featured images, so add a post for each project and give it a photo."
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:100
+msgid "Add a post"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:104
+msgid "Add a Google Maps key (optional)"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:105
+msgid "The contact section shows a map when you supply your own Google Maps API key. Without one it shows your address as text, which is the right default."
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:108
+msgid "Open Contact settings"
+msgstr ""
+
+#: inc/libraries/class-bonkers-recommended-actions.php:233
+msgid "Set up Bonkers"
+msgstr ""
+
+#: inc/scripts/scripts.php:57
+msgid "Expand child menu"
+msgstr ""
+
+#: inc/scripts/scripts.php:58
+msgid "Collapse child menu"
+msgstr ""
+
+#. translators: %s: post author name.
+#: inc/template-tags.php:35
+#, php-format
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:44
+#: inc/template-tags.php:50
+msgid ", "
+msgstr ""
+
+#. translators: %1$s: list of categories the post is in.
+#: inc/template-tags.php:47
+#, php-format
+msgid "In %1$s"
+msgstr ""
+
+#. translators: %1$s: list of tags on the post.
+#: inc/template-tags.php:53
+#, php-format
+msgid "Tagged %1$s"
+msgstr ""
+
+#: inc/template-tags.php:60
+msgid "With "
+msgstr ""
+
+#: inc/template-tags.php:62
+msgid "Leave a comment"
+msgstr ""
+
+#: inc/template-tags.php:62
+msgid "1 Comment"
+msgstr ""
+
+#: inc/template-tags.php:62
+msgid "% Comments"
+msgstr ""
+
+#: inc/theme-functions/retina-logo.php:106
+msgid "Is this image retina-ready?"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:9
+msgid "Sidebar"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:25
+msgid "Front Page - Services Section"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:27
+msgid "This is the Services Section in the Front Page. Here Add the \"Bonkers - Service widget\""
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:37
+msgid "Front Page - Phone Section Left"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:39
+msgid "This is the left Phone Section in the Front Page. Here Add the \"Bonkers - Phone Feature\""
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:49
+msgid "Front Page - Phone Section Right"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:51
+msgid "This is the right Phone Section in the Front Page. Here Add the \"Bonkers - Phone Feature\""
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:61
+msgid "Front Page - Team Section"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:63
+msgid "This is the Team Section in the Front Page. Here Add the \"Bonkers - Team Member\""
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:73
+msgid "Front Page - Clients Section"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:75
+msgid "This is the Clients Section in the Front Page. Here Add the \"Bonkers - Client Logo\""
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:90
+msgid "First Footer Widgets Area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:92
+msgid "These are widgets for the first footer area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:99
+msgid "Second Footer Widgets Area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:101
+msgid "These are widgets for the second footer area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:108
+msgid "Third Footer Widgets Area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:110
+msgid "These are widgets for the third footer area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:117
+msgid "Fourth Footer Widgets Area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:119
+msgid "These are widgets for the fourth footer area"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:133
+msgid "Front Page: Testimonials"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:134
+msgid "Front Page: Numbers"
+msgstr ""
+
+#: inc/widget-areas/widget-areas.php:140
+msgid "Drop the matching Bonkers widget in here. An empty area hides its section."
+msgstr ""
+
+#: inc/widgets/class-bonkers-client-logo.php:11
+msgid "Bonkers - Client Logo"
+msgstr ""
+
+#: inc/widgets/class-bonkers-client-logo.php:13
+msgid "Display a client logo."
+msgstr ""
+
+#: inc/widgets/class-bonkers-client-logo.php:123
+#: inc/widgets/class-bonkers-phone-feature.php:162
+#: inc/widgets/class-bonkers-service.php:174
+#: inc/widgets/class-bonkers-team-member.php:214
+msgid "Upload Image"
+msgstr ""
+
+#: inc/widgets/class-bonkers-client-logo.php:130
+#: inc/widgets/class-bonkers-service.php:212
+msgid "Link"
+msgstr ""
+
+#: inc/widgets/class-bonkers-contact-info.php:11
+msgid "Bonkers - Contact Info"
+msgstr ""
+
+#: inc/widgets/class-bonkers-contact-info.php:13
+msgid "Display contact info."
+msgstr ""
+
+#: inc/widgets/class-bonkers-contact-info.php:128
+#: inc/widgets/class-bonkers-phone-feature.php:175
+#: inc/widgets/class-bonkers-service.php:187
+msgid "Title"
+msgstr ""
+
+#: inc/widgets/class-bonkers-phone-feature.php:11
+msgid "Bonkers - Phone Feature"
+msgstr ""
+
+#: inc/widgets/class-bonkers-phone-feature.php:13
+msgid "Display a Phone Feature description."
+msgstr ""
+
+#: inc/widgets/class-bonkers-phone-feature.php:167
+#: inc/widgets/class-bonkers-service.php:179
+msgid "Or an icon class"
+msgstr ""
+
+#: inc/widgets/class-bonkers-phone-feature.php:169
+#: inc/widgets/class-bonkers-service.php:181
+msgid "Any Font Awesome class. Used when no image is set."
+msgstr ""
+
+#: inc/widgets/class-bonkers-service.php:11
+msgid "Bonkers - Service widget"
+msgstr ""
+
+#: inc/widgets/class-bonkers-service.php:13
+msgid "Display a Service or Feature description."
+msgstr ""
+
+#: inc/widgets/class-bonkers-service.php:205
+msgid "Link Title"
+msgstr ""
+
+#: inc/widgets/class-bonkers-stat.php:15
+msgid "Bonkers - Number"
+msgstr ""
+
+#: inc/widgets/class-bonkers-stat.php:17
+msgid "A figure worth stating, with a caption."
+msgstr ""
+
+#: inc/widgets/class-bonkers-stat.php:41
+msgid "Figure"
+msgstr ""
+
+#: inc/widgets/class-bonkers-stat.php:45
+msgid "Caption"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:11
+msgid "Bonkers - Team Member"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:13
+msgid "Display info about a team member."
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:198
+msgid "Use square images (1:1)"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:231
+msgid "Position"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:240
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:244
+msgid "Twitter URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:248
+msgid "Instagram URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:252
+msgid "Snapchat URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:256
+msgid "Google Plus URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:260
+msgid "Linkedin URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:264
+msgid "Github URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:268
+msgid "WordPress URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:272
+msgid "YouTube URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-team-member.php:276
+msgid "Vimeo URL"
+msgstr ""
+
+#: inc/widgets/class-bonkers-testimonial.php:15
+msgid "Bonkers - Testimonial"
+msgstr ""
+
+#: inc/widgets/class-bonkers-testimonial.php:17
+msgid "A quote, who said it, and their photo."
+msgstr ""
+
+#: inc/widgets/class-bonkers-testimonial.php:60
+msgid "Quote"
+msgstr ""
+
+#: inc/widgets/class-bonkers-testimonial.php:68
+msgid "Role or company"
+msgstr ""
+
+#: inc/widgets/class-bonkers-testimonial.php:72
+msgid "Photo URL"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Front Page"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Full width"
+msgstr ""
+
+#: patterns/contact-details.php
+msgctxt "Pattern title"
+msgid "Contact details"
+msgstr ""
+
+#: patterns/contact-details.php
+msgctxt "Pattern description"
+msgid "Studio address, email and opening hours in three columns."
+msgstr ""
+
+#: patterns/contact-details.php:15
+msgctxt "Pattern heading"
+msgid "Come and find us"
+msgstr ""
+
+#: patterns/contact-details.php:27
+msgctxt "Pattern heading"
+msgid "The studio"
+msgstr ""
+
+#: patterns/contact-details.php:31
+msgctxt "Pattern address line"
+msgid "Street address"
+msgstr ""
+
+#: patterns/contact-details.php:31
+msgctxt "Pattern address line"
+msgid "City and postcode"
+msgstr ""
+
+#: patterns/contact-details.php:39
+msgctxt "Pattern heading"
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/contact-details.php:43
+msgctxt "Pattern email"
+msgid "hello@example.com"
+msgstr ""
+
+#: patterns/contact-details.php:43
+msgctxt "Pattern telephone"
+msgid "+1 (000) 000-0000"
+msgstr ""
+
+#: patterns/contact-details.php:51
+msgctxt "Pattern heading"
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/contact-details.php:55
+msgctxt "Pattern hours"
+msgid "Monday to Friday, 9 to 6"
+msgstr ""
+
+#: patterns/contact-details.php:55
+msgctxt "Pattern hours"
+msgid "Weekends by appointment"
+msgstr ""
+
+#: patterns/cta-banner.php
+msgctxt "Pattern title"
+msgid "Call to action banner"
+msgstr ""
+
+#: patterns/cta-banner.php
+msgctxt "Pattern description"
+msgid "A dark band with one line of copy and a single button."
+msgstr ""
+
+#: patterns/cta-banner.php:15
+msgctxt "Pattern heading"
+msgid "Got a shoot in mind?"
+msgstr ""
+
+#: patterns/cta-banner.php:19
+msgctxt "Pattern copy"
+msgid "Tell us the dates and what you need photographed. We will come back with a plan and a price."
+msgstr ""
+
+#: patterns/cta-banner.php:25
+msgctxt "Pattern button"
+msgid "Book a shoot"
+msgstr ""
+
+#: patterns/hero-headline.php
+msgctxt "Pattern title"
+msgid "Hero headline"
+msgstr ""
+
+#: patterns/hero-headline.php
+msgctxt "Pattern description"
+msgid "A full-width banner with a headline, a line of copy and two buttons."
+msgstr ""
+
+#: patterns/hero-headline.php:15
+msgctxt "Pattern headline"
+msgid "Work worth showing"
+msgstr ""
+
+#: patterns/hero-headline.php:19
+msgctxt "Pattern copy"
+msgid "A short line about what you do and who you do it for. Two sentences at most."
+msgstr ""
+
+#: patterns/hero-headline.php:25
+msgctxt "Pattern button"
+msgid "See the work"
+msgstr ""
+
+#: patterns/hero-headline.php:29
+msgctxt "Pattern button"
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/services-trio.php
+msgctxt "Pattern title"
+msgid "Three services"
+msgstr ""
+
+#: patterns/services-trio.php
+msgctxt "Pattern description"
+msgid "Three cards describing what you offer, each with a short checklist."
+msgstr ""
+
+#: patterns/services-trio.php:15
+msgctxt "Pattern heading"
+msgid "What we do"
+msgstr ""
+
+#: patterns/services-trio.php:27
+msgctxt "Pattern heading"
+msgid "Photography"
+msgstr ""
+
+#: patterns/services-trio.php:31
+#: patterns/services-trio.php:57
+#: patterns/services-trio.php:83
+msgctxt "Pattern copy"
+msgid "One sentence on the service and what a client gets at the end of it."
+msgstr ""
+
+#: patterns/services-trio.php:37
+msgctxt "Pattern list item"
+msgid "Half or full day"
+msgstr ""
+
+#: patterns/services-trio.php:40
+msgctxt "Pattern list item"
+msgid "Retouched finals"
+msgstr ""
+
+#: patterns/services-trio.php:43
+msgctxt "Pattern list item"
+msgid "Licensed for print and web"
+msgstr ""
+
+#: patterns/services-trio.php:53
+msgctxt "Pattern heading"
+msgid "Art direction"
+msgstr ""
+
+#: patterns/services-trio.php:63
+msgctxt "Pattern list item"
+msgid "Moodboards and casting"
+msgstr ""
+
+#: patterns/services-trio.php:66
+msgctxt "Pattern list item"
+msgid "On-set styling"
+msgstr ""
+
+#: patterns/services-trio.php:69
+msgctxt "Pattern list item"
+msgid "Shot lists"
+msgstr ""
+
+#: patterns/services-trio.php:79
+msgctxt "Pattern heading"
+msgid "Post production"
+msgstr ""
+
+#: patterns/services-trio.php:89
+msgctxt "Pattern list item"
+msgid "Colour matching"
+msgstr ""
+
+#: patterns/services-trio.php:92
+msgctxt "Pattern list item"
+msgid "Crops for every platform"
+msgstr ""
+
+#: patterns/services-trio.php:95
+msgctxt "Pattern list item"
+msgid "Delivery in 48 hours"
+msgstr ""
+
+#: patterns/stats-band.php
+msgctxt "Pattern title"
+msgid "Numbers band"
+msgstr ""
+
+#: patterns/stats-band.php
+msgctxt "Pattern description"
+msgid "Four figures on a dark band, for years, clients or projects."
+msgstr ""
+
+#: patterns/stats-band.php:19
+msgctxt "Pattern figure"
+msgid "12"
+msgstr ""
+
+#: patterns/stats-band.php:23
+msgctxt "Pattern figure label"
+msgid "Years in the trade"
+msgstr ""
+
+#: patterns/stats-band.php:31
+msgctxt "Pattern figure"
+msgid "240"
+msgstr ""
+
+#: patterns/stats-band.php:35
+msgctxt "Pattern figure label"
+msgid "Projects delivered"
+msgstr ""
+
+#: patterns/stats-band.php:43
+msgctxt "Pattern figure"
+msgid "38"
+msgstr ""
+
+#: patterns/stats-band.php:47
+msgctxt "Pattern figure label"
+msgid "Regular clients"
+msgstr ""
+
+#: patterns/stats-band.php:55
+msgctxt "Pattern figure"
+msgid "48h"
+msgstr ""
+
+#: patterns/stats-band.php:59
+msgctxt "Pattern figure label"
+msgid "Average turnaround"
+msgstr ""
+
+#: patterns/team-row.php
+msgctxt "Pattern title"
+msgid "Team row"
+msgstr ""
+
+#: patterns/team-row.php
+msgctxt "Pattern description"
+msgid "Portraits with a name and a role beneath each, for an about page."
+msgstr ""
+
+#: patterns/team-row.php:16
+msgctxt "Pattern heading"
+msgid "The people"
+msgstr ""
+
+#: patterns/team-row.php:32
+#: patterns/team-row.php:48
+msgctxt "Pattern name"
+msgid "First name Last name"
+msgstr ""
+
+#: patterns/team-row.php:36
+msgctxt "Pattern role"
+msgid "Photographer"
+msgstr ""
+
+#: patterns/team-row.php:52
+msgctxt "Pattern role"
+msgid "Art director"
+msgstr ""
+
+#: patterns/testimonial.php
+msgctxt "Pattern title"
+msgid "Testimonial"
+msgstr ""
+
+#: patterns/testimonial.php
+msgctxt "Pattern description"
+msgid "A single quotation on a tinted band, credited to the person who said it."
+msgstr ""
+
+#: patterns/testimonial.php:17
+msgctxt "Pattern quotation"
+msgid "One or two sentences in the client's own words, about what changed for them. Short quotations read better than long ones."
+msgstr ""
+
+#: patterns/testimonial.php:19
+msgctxt "Pattern quotation credit"
+msgid "Name, Company"
+msgstr ""
+
+#: patterns/work-grid.php
+msgctxt "Pattern title"
+msgid "Work grid"
+msgstr ""
+
+#: patterns/work-grid.php
+msgctxt "Pattern description"
+msgid "A heading and three captioned images, for showing recent work."
+msgstr ""
+
+#: patterns/work-grid.php:16
+msgctxt "Pattern heading"
+msgid "Recent work"
+msgstr ""
+
+#: patterns/work-grid.php:20
+msgctxt "Pattern copy"
+msgid "A line about the kind of work you take on."
+msgstr ""
+
+#: patterns/work-grid.php:28
+#: patterns/work-grid.php:36
+#: patterns/work-grid.php:44
+msgctxt "Pattern caption"
+msgid "Project name"
+msgstr ""
+
+#. translators: %s: the search query.
+#: search.php:20
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: opening link tag to the new post screen, 2: closing link tag.
+#: template-parts/content-none.php:23
+#, php-format
+msgid "Ready to publish your first post? %1$s Get started here %2$s."
+msgstr ""
+
+#: template-parts/content-none.php:29
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:34
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:26
+#: template-parts/content-search.php:43
+#: template-parts/content-single.php:41
+#: template-parts/content.php:40
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/pagination.php:12
+msgid "Previous page"
+msgstr ""
+
+#: template-parts/pagination.php:13
+msgid "Next page"
+msgstr ""
+
+#: template-parts/section-contact.php:107
+msgid "View on Google Maps"
+msgstr ""
+
+#: template-parts/section-subscribe.php:65
+msgid "Add your newsletter form URL in the Customizer and this section will appear on the site."
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Headings"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Body text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rule"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "PT Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
