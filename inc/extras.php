@@ -461,6 +461,43 @@ function bonkers_maps_api_key() {
 }
 
 /**
+ * Hook the template part so child overrides also get the map scripts.
+ */
+function bonkers_enqueue_contact_map() {
+	if ( ! bonkers_option( 'contact_enable', true ) && ! is_customize_preview() ) {
+		return;
+	}
+
+	if ( '' !== bonkers_maps_api_key() && false !== bonkers_get_coordinates() ) {
+		wp_enqueue_script( 'bonkers_google_maps_custom' );
+	}
+}
+add_action( 'get_template_part_template-parts/section-contact', 'bonkers_enqueue_contact_map' );
+
+/**
+ * Also supply coordinates to plugins that enqueue the map as a dependency.
+ */
+function bonkers_localize_contact_map() {
+	if ( ! wp_script_is( 'bonkers_google_maps_custom' ) ) {
+		return;
+	}
+
+	$coordinates = bonkers_get_coordinates();
+	if ( $coordinates ) {
+		wp_localize_script(
+			'bonkers_google_maps_custom',
+			'bonkersGMaps',
+			array(
+				'lat'  => (float) $coordinates[0],
+				'lon'  => (float) $coordinates[1],
+				'zoom' => absint( get_option( 'bonkers_addons_contact_zoom', '13' ) ),
+			)
+		);
+	}
+}
+add_action( 'wp_print_footer_scripts', 'bonkers_localize_contact_map', 1 );
+
+/**
  * Geocode the contact address, caching the result per address.
  *
  * @return array|false [ lat, lng ], or false when there is no key or the
@@ -476,8 +513,13 @@ function bonkers_get_coordinates() {
 	$address         = bonkers_option( 'contact_address', __( 'Central Park, New York, NY, United States', 'bonkers' ) );
 	$encoded_adress  = rawurlencode( $address );
 
-	if ( isset( $all_coordinates[ $encoded_adress ] ) ) {
-		return $all_coordinates[ $encoded_adress ];
+	// Older versions stored spaces as plus signs. Read both cache formats.
+	foreach ( array( $encoded_adress, urlencode( $address ) ) as $index ) {
+		if ( isset( $all_coordinates[ $index ] ) && is_array( $all_coordinates[ $index ] )
+			&& isset( $all_coordinates[ $index ][0], $all_coordinates[ $index ][1] )
+			&& is_numeric( $all_coordinates[ $index ][0] ) && is_numeric( $all_coordinates[ $index ][1] ) ) {
+			return $all_coordinates[ $index ];
+		}
 	}
 
 	$key = bonkers_maps_api_key();
@@ -485,6 +527,14 @@ function bonkers_get_coordinates() {
 	if ( '' === $key ) {
 		return false;
 	}
+
+	// The enqueue hook and the template both check coordinates. Avoid
+	// retrying the same failed lookup within a request.
+	static $lookups = array();
+	if ( isset( $lookups[ $key ][ $encoded_adress ] ) ) {
+		return $lookups[ $key ][ $encoded_adress ];
+	}
+	$lookups[ $key ][ $encoded_adress ] = false;
 
 	$response = wp_remote_get(
 		add_query_arg(
@@ -506,14 +556,14 @@ function bonkers_get_coordinates() {
 		return false;
 	}
 
-	if ( empty( $g_response['results'][0]['geometry']['location'] ) ) {
+	$location = $g_response['results'][0]['geometry']['location'] ?? array();
+	if ( ! isset( $location['lat'], $location['lng'] ) || ! is_numeric( $location['lat'] ) || ! is_numeric( $location['lng'] ) ) {
 		return false;
 	}
 
-	$location = $g_response['results'][0]['geometry']['location'];
-
 	$coordinates                    = is_array( $coordinates ) ? $coordinates : array();
 	$coordinates[ $encoded_adress ] = array( $location['lat'], $location['lng'] );
+	$lookups[ $key ][ $encoded_adress ] = $coordinates[ $encoded_adress ];
 	update_option( 'bonkers_maps_coordinates', $coordinates );
 
 	return $coordinates[ $encoded_adress ];

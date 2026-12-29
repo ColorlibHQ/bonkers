@@ -17,25 +17,12 @@ wp_enqueue_script( 'flickity', get_template_directory_uri() . '/assets/js/vendor
 //=================================================================
 
 //Google Maps  ===========================================================
-// Via the helper so a key set in the Customizer works, not only the old option.
+// Keep these footer handles available to child themes. Only the contact
+// section knows whether a map will be rendered.
 $bonkers_contact_key = bonkers_maps_api_key();
 if ( $bonkers_contact_key ) {
-
-	wp_enqueue_script( 'google-maps', 'https://maps.googleapis.com/maps/api/js?key=' . rawurlencode( $bonkers_contact_key ), array(), '1.0.0', true );
-
-	$bonkers_contact_lat_long = bonkers_get_coordinates();
-
-	if ( $bonkers_contact_lat_long ) {
-		wp_enqueue_script( 'bonkers_google_maps_custom', get_template_directory_uri() . '/assets/js/google-maps.js', array(), '1.0.0', true );
-
-		$bonkers_contact_zoom = absint( get_option( 'bonkers_addons_contact_zoom', '13' ) );
-		$bonkers_g_maps       = array(
-			'lat'  => trim( esc_attr( $bonkers_contact_lat_long[0] ) ),
-			'lon' => trim( esc_attr( $bonkers_contact_lat_long[1] ) ),
-			'zoom' => $bonkers_contact_zoom,
-		);
-		wp_localize_script( 'bonkers_google_maps_custom', 'bonkersGMaps', $bonkers_g_maps );
-	}
+	wp_register_script( 'google-maps', 'https://maps.googleapis.com/maps/api/js?key=' . rawurlencode( $bonkers_contact_key ), array(), '1.0.0', true );
+	wp_register_script( 'bonkers_google_maps_custom', get_template_directory_uri() . '/assets/js/google-maps.js', array( 'jquery', 'google-maps' ), '1.0.0', true );
 }
 //=================================================================
 

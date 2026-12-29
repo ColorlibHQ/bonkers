@@ -400,6 +400,35 @@ img { max-width: 100%; height: auto; }
 
 /* -------------------------------------------------- motion */
 
+/* The entrance starts 40px to the right, but phones have only 20px of gutter. */
+@media (max-width: 767px) {
+	body.ql_animations:not(.pace-done) .entry-header .page-title,
+	body.ql_animations:not(.pace-done) .entry-header .post-title,
+	body.ql_animations:not(.pace-done) .page-header .page-title,
+	body.ql_animations:not(.pace-done) #sidebar .widget {
+		transform: none;
+	}
+}
+
+/* Pace normally reveals these elements once the page has loaded. */
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+	body.ql_animations .welcome-title,
+	body.ql_animations .ql_filter,
+	body.ql_animations .entry-header .page-title,
+	body.ql_animations .entry-header .post-title,
+	body.ql_animations .page-header .page-title,
+	body.ql_animations #content .post-content,
+	body.ql_animations #content .post-image,
+	body.ql_animations .pagination,
+	body.ql_animations.single .metadata,
+	body.ql_animations.single .glaciar-horizontal,
+	body.ql_animations #sidebar .widget {
+		opacity: 1;
+		transform: none;
+		transition: none;
+	}
+}
+
 @media (prefers-reduced-motion: reduce) {
 	*,
 	*::before,
@@ -407,6 +436,7 @@ img { max-width: 100%; height: auto; }
 		animation-duration: .001ms !important;
 		animation-iteration-count: 1 !important;
 		transition-duration: .001ms !important;
+		transition-delay: 0s !important;
 		scroll-behavior: auto !important;
 	}
 }
